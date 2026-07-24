@@ -1,0 +1,17 @@
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.event-grid-empty {
+  grid-column: 1 / -1;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 640px) {
+  .event-grid { grid-template-columns: 1fr; gap: 16px; }
+}

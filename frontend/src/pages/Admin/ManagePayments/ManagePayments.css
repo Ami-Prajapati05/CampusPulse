@@ -1,0 +1,31 @@
+.manage-payments { display: flex; flex-direction: column; gap: 24px; }
+
+.payments-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.payment-stat-card {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.payment-stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.payment-stat-val { font-size: 24px; font-weight: 800; color: var(--text-primary); font-family: var(--font-display); }
+.payment-stat-label { font-size: 13px; color: var(--text-secondary); }
+
+@media (max-width: 768px) { .payments-stats { grid-template-columns: repeat(2,1fr); } }

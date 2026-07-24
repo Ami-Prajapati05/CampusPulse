@@ -1,0 +1,49 @@
+.manage-bookings { display: flex; flex-direction: column; gap: 24px; }
+
+.bookings-controls {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.bookings-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.b-stat {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: center;
+}
+
+.b-stat-num { font-size: 28px; font-weight: 800; color: var(--primary); font-family: var(--font-display); }
+.b-stat-label { font-size: 13px; color: var(--text-secondary); font-weight: 500; }
+
+.attendee-cell { display: flex; flex-direction: column; gap: 2px; }
+.attendee-name { font-size: 13px; font-weight: 600; color: var(--text-primary); }
+.attendee-email { font-size: 12px; color: var(--text-secondary); }
+
+.booking-id-code {
+  font-family: monospace;
+  font-size: 12px;
+  background: var(--bg-secondary);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: var(--primary);
+}
+
+.checkin-done { font-size: 12px; color: var(--success); font-weight: 600; }
+.checkin-pending { font-size: 12px; color: var(--text-tertiary); font-weight: 500; }
+
+@media (max-width: 768px) {
+  .bookings-stats { grid-template-columns: repeat(2,1fr); }
+}

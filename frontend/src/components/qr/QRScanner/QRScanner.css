@@ -1,0 +1,96 @@
+.qr-scanner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.scanner-viewport {
+  width: 100%;
+  aspect-ratio: 1;
+  background: #0f172a;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--border);
+}
+
+.scanner-viewport #qr-reader video {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+}
+
+.scanning-active { border-color: var(--primary); box-shadow: 0 0 0 4px rgba(37,99,235,0.2); }
+
+.scanner-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255,255,255,0.4);
+}
+
+.scanner-icon { font-size: 48px; }
+.scanner-placeholder p { font-size: 14px; }
+
+.scanner-controls { display: flex; justify-content: center; }
+
+.scanner-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--text-tertiary);
+  font-weight: 500;
+}
+
+.scanner-divider::before,
+.scanner-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.scanner-manual {
+  display: flex;
+  gap: 10px;
+}
+
+.scanner-result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 40px 32px;
+  border-radius: var(--radius-xl);
+  border: 2px solid;
+  text-align: center;
+  animation: scaleIn 0.3s ease;
+}
+
+.result-success { border-color: var(--success); background: var(--success-light); }
+.result-error { border-color: var(--danger); background: var(--danger-light); }
+
+.result-icon { font-size: 48px; }
+.result-title { font-size: 22px; font-weight: 800; color: var(--text-primary); }
+
+.result-info {
+  background: white;
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  text-align: left;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.result-error-msg { font-size: 14px; color: var(--danger); font-weight: 500; }

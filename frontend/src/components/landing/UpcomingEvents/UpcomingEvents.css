@@ -1,0 +1,10 @@
+.upcoming-section { background: var(--bg-secondary); }
+
+.upcoming-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 900px) { .upcoming-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .upcoming-grid { grid-template-columns: 1fr; } }

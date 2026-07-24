@@ -1,0 +1,11 @@
+.my-wishlist { display: flex; flex-direction: column; gap: 24px; }
+
+.wishlist-count-badge {
+  background: var(--danger-light);
+  color: var(--danger);
+  padding: 6px 16px;
+  border-radius: var(--radius-full);
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid var(--danger);
+}

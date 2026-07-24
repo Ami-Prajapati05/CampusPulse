@@ -1,0 +1,59 @@
+.qr-scanner-page { display: flex; flex-direction: column; gap: 24px; }
+
+.scanner-page-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.scanner-card { padding: 24px; display: flex; flex-direction: column; gap: 20px; }
+.scanner-card-header { display: flex; flex-direction: column; gap: 12px; }
+.scanner-card-header h3 { font-size: 17px; font-weight: 700; }
+
+.attendance-live-count {
+  background: var(--success-light);
+  color: var(--success);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.live-attendance-list {
+  max-height: 520px;
+  overflow-y: auto;
+}
+
+.att-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 48px 24px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  text-align: center;
+}
+
+.att-placeholder span { font-size: 32px; }
+
+.live-att-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.live-att-item:last-child { border-bottom: none; }
+.live-att-new { background: var(--success-light); }
+.live-att-check { font-size: 18px; margin-top: 2px; }
+.live-att-name { font-size: 13px; font-weight: 700; color: var(--text-primary); }
+.live-att-email { font-size: 12px; color: var(--text-secondary); }
+.live-att-time { font-size: 11px; color: var(--text-tertiary); margin-top: 2px; }
+
+@media (max-width: 900px) {
+  .scanner-page-grid { grid-template-columns: 1fr; }
+}

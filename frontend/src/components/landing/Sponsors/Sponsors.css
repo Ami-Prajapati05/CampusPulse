@@ -1,0 +1,64 @@
+.sponsors-section {
+  padding: 48px 0;
+  background: var(--card-bg);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.sponsors-label {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-tertiary);
+  margin-bottom: 28px;
+}
+
+.sponsors-track-wrap { overflow: hidden; position: relative; }
+
+.sponsors-track-wrap::before,
+.sponsors-track-wrap::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  z-index: 2;
+}
+
+.sponsors-track-wrap::before { left: 0; background: linear-gradient(to right, var(--card-bg), transparent); }
+.sponsors-track-wrap::after { right: 0; background: linear-gradient(to left, var(--card-bg), transparent); }
+
+.sponsors-track {
+  display: flex;
+  gap: 40px;
+  width: max-content;
+  animation: scrollLeft 25s linear infinite;
+}
+
+@keyframes scrollLeft {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.sponsor-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+  transition: var(--transition);
+}
+
+.sponsor-item:hover {
+  border-color: var(--primary);
+  background: var(--primary-light);
+}
+
+.sponsor-logo { font-size: 20px; }
+.sponsor-name { font-size: 13px; font-weight: 700; color: var(--text-secondary); }

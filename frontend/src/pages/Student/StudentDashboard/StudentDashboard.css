@@ -1,0 +1,147 @@
+.student-dashboard { display: flex; flex-direction: column; gap: 28px; }
+
+.dashboard-welcome { flex: 1; }
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.student-dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 24px;
+  align-items: start;
+}
+
+.dashboard-section {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dashboard-side { display: flex; flex-direction: column; gap: 20px; }
+
+.section-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-heading {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.view-all-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.view-all-link:hover { text-decoration: underline; }
+
+.booking-event-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.booking-event-thumb {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.ticket-tier-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--bg-secondary);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+.upcoming-list { display: flex; flex-direction: column; gap: 12px; }
+
+.upcoming-event-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  text-decoration: none;
+  transition: var(--transition);
+  background: var(--bg-secondary);
+}
+
+.upcoming-event-item:hover {
+  border-color: var(--primary);
+  background: var(--primary-light);
+}
+
+.upcoming-event-img {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.upcoming-event-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.upcoming-event-cat { font-size: 11px; color: var(--primary); font-weight: 600; }
+.upcoming-event-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.upcoming-event-date { font-size: 11px; color: var(--text-secondary); }
+
+.upcoming-event-price {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.profile-card-mini {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-mini-name { font-size: 16px; font-weight: 700; color: var(--text-primary); }
+.profile-mini-email { font-size: 13px; color: var(--text-secondary); }
+.profile-mini-college { font-size: 13px; color: var(--text-secondary); margin-top: 4px; }
+.profile-mini-dept { font-size: 13px; color: var(--text-secondary); }
+
+.loading-rows { display: flex; flex-direction: column; gap: 12px; padding: 12px; }
+.skeleton-row { height: 48px; border-radius: var(--radius); }
+
+@media (max-width: 1024px) {
+  .student-dashboard-grid { grid-template-columns: 1fr; }
+}

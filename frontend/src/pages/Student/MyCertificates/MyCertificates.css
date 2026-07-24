@@ -1,0 +1,93 @@
+.my-certificates { display: flex; flex-direction: column; gap: 24px; padding: 20px; }
+
+.cert-count-badge {
+  background: var(--warning-light);
+  color: var(--warning);
+  padding: 6px 16px;
+  border-radius: var(--radius-full);
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid var(--warning);
+}
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 30px;
+}
+
+.cert-card {
+  background: white;
+  border: 12px double #2c3e50;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  padding: 40px;
+  text-align: center;
+  position: relative;
+  font-family: 'Times New Roman', serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 450px;
+  break-inside: avoid;
+}
+
+.cert-card-header {
+  padding-bottom: 20px;
+  border-bottom: 2px solid #2c3e50;
+  margin-bottom: 25px;
+}
+
+.cert-org {
+  font-family: 'Georgia', serif;
+  font-size: 22px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+.cert-presents {
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin: 15px 0;
+  color: #34495e;
+}
+
+.cert-event-name {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 30px 0;
+  color: #000;
+  line-height: 1.2;
+}
+
+.cert-meta {
+  display: flex;
+  justify-content: space-between;
+  background: #fdfdfd;
+  padding: 20px;
+  border: 1px solid #eee;
+  margin-top: auto;
+}
+
+.cert-meta-item { display: flex; flex-direction: column; align-items: center; }
+
+.cert-meta-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #777;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.cert-meta-val { font-size: 15px; font-weight: 600; color: #2c3e50; }
+
+.cert-card-footer {
+  padding-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Hover effect */
+.cert-card:hover { transform: translateY(-5px); transition: 0.3s; }

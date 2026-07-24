@@ -1,0 +1,41 @@
+.dark {
+  --bg: #0F172A;
+  --bg-secondary: #1E293B;
+  --card-bg: #1E293B;
+  --card-border: #334155;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --card-shadow-hover: 0 10px 40px rgba(0,0,0,0.4);
+
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --text-tertiary: #64748B;
+
+  --border: #334155;
+  --border-dark: #475569;
+
+  --input-bg: #1E293B;
+  --input-border: #334155;
+
+  --primary-light: rgba(37,99,235,0.15);
+  --secondary-light: rgba(79,70,229,0.15);
+  --accent-light: rgba(6,182,212,0.15);
+  --success-light: rgba(34,197,94,0.15);
+  --warning-light: rgba(245,158,11,0.15);
+  --danger-light: rgba(239,68,68,0.15);
+
+  --sidebar-bg: #0F172A;
+  --sidebar-hover: #1E293B;
+}
+
+.dark .glass {
+  background: rgba(30,41,59,0.85);
+  border-color: rgba(51,65,85,0.5);
+}
+
+.dark .skeleton {
+  background: linear-gradient(90deg, #1e293b 25%, #334155 50%, #1e293b 75%);
+  background-size: 200% 100%;
+}
+
+.dark ::-webkit-scrollbar-thumb { background: #334155; }
+.dark ::-webkit-scrollbar-thumb:hover { background: #475569; }
